@@ -18,6 +18,7 @@
   * [heliohost.org](https://www.heliohost.org) — Community powered free hosting for everyone.
   * [hostman.com](https://hostman.com) — Deploy up to 3 static sites from your GitHub repository for free.
   * [InfinityFree](https://infinityfree.net/) - Free PHP website hosting with MySQL, cPanel, and no ads.
+  * [Kiwifold](https://kiwifold.com/) - Upload a finished static site, a ZIP or a file such as a PDF and get a link, from the browser or Claude/ChatGPT. Free: 5 projects, 500 MB, custom domains, no ads or badge. No PHP or databases.
   * [Krut AI](https://krut.ai/) — Free hosting with automatic HTTPS for one app built in Krut AI (describe it in plain English and it builds a full-stack Next.js app with sign-in and PostgreSQL), on a krut.ai address or your own domain. Free apps show a small "Built on Krut" badge.
   * [neocities.org](https://neocities.org) — Static, 1 GB free storage with 200 GB Bandwidth.
   * [netlify.com](https://www.netlify.com/) — Builds, deploy and hosts static site/app free for, 100 GB data and 100 GB/month bandwidth.
